@@ -1,0 +1,158 @@
+body{
+    background-color: rgb(30,32,43);
+}
+
+
+:root {
+    --primary-color: #009ad8; 
+    --semi-dark-bg: rgba(0, 0, 0, 0.5); 
+    --text-color: #ffffff; 
+}
+
+
+/*!      navbar    */
+.navbar {
+    background-color: var(--semi-dark-bg);
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+.logo-icon {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.custom-nav-link {
+    color: var(--text-color) ;
+    padding: 2px 20px !important;
+    margin: 0 5px;
+    border: 2px solid transparent;
+    border-radius: 30px; 
+}
+
+.custom-nav-link.active,
+.custom-nav-link:hover {
+    border-color: rgb(0,154,216);
+    color: rgb(0,154,216) !important;
+}
+
+
+/*?       cards       */
+
+.banner {
+    background-image: url("../images/banner.png");
+    background-repeat: no-repeat;
+}
+
+.form-control {
+    color: var(--bs-body-color);
+    padding: 10px;
+    background-color: rgb(30,32,43) !important;
+    border: transparent;
+    transition:none;
+}
+
+.form-control:focus {
+    color: white;
+    background-color: rgb(30,32,43) !important;
+    border-color: transparent;
+    outline: 0;
+    box-shadow: none !important;
+}
+
+.form-control::placeholder {
+    color: var(--bs-secondary);
+}
+
+.btn-top {
+    position: absolute;
+    right: 8px;
+    top: 7px;
+}
+
+.card-text {
+    height: 300px;
+}
+
+.temp-current {
+    font-size: 90px;
+    font-weight: bolder;
+}
+
+.card {
+    background-color:rgb(50,53,68) ;
+}
+
+.card-middle {
+    background-color:rgb(38,41,54);
+}
+
+/**   footer   */
+.footer-section {
+background-color: #262930;
+    color: #ffffff;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.subscribe-bar {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    padding: 5px;
+}
+
+
+.subscribe-input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.subscribe-button {
+    background-color: #009ad8 !important;
+    border-color: #009ad8 !important;
+    border-radius: 30px !important;
+    padding: 10px 30px !important;
+    font-weight: bold;
+}
+
+.subscribe-button:hover {
+    background-color: #0077b3 !important;
+    border-color: #0077b3 !important;
+}
+
+.social-icons .social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #1E202b;
+    color: #2569b8;
+    font-size: 1rem;
+    margin: 0 1px;
+    text-decoration: none;
+}
+
+
+.social-icons .social-icon:hover {
+    background-color: #009ad8;
+
+}
+
+.copyright-text {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+
+
+
+
+

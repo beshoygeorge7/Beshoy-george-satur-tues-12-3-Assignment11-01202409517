@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-transparent">
+        <div class="container custom-container">
+            <a class="navbar-brand text-white d-flex align-items-center py-4" href="#">
+                <i class="fas fa-cloud me-2 logo-icon"></i>
+                <div>
+                    <span class="d-block fw-bold logo-text">Weather</span>
+                    <small class="tagline">tagline goes here</small>
+                </div>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link custom-nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link custom-nav-link" href="#">News</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link custom-nav-link" href="#">Live cameras</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link custom-nav-link" href="#">Photos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link custom-nav-link" href="#">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="banner">
+        <img src="./images/" alt="">
+        <section class=" p-5 ">
+            <div class="input w-75 mx-auto position-relative">
+                <input type="text" class="form-control rounded-5 p-3" placeholder="find your location..." id="myInput">
+                <button type="button" class="btn btn-primary rounded-5 btn-top px-4 py-2">Find</button>
+            </div>
+        </section>
+        <section class="container px-5">
+            <div class="row g-0 m-5">
+            </div>
+        </section>
+    </div>
+    </main>
+    <footer class="footer-section py-5 mt-5">
+        <div class="container custom-container px-5 ">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mb-4 mb-lg-0">
+                    <div class="input mx-auto position-relative ">
+                <input type="text" class="form-control rounded-5 p-3" placeholder="Enter Your email to subscribe..." >
+                <button type="button" class="btn btn-primary rounded-5 btn-top px-4 py-2">Subscribe</button>
+            </div>
+                </div>
+                <div class="col-lg-4 text-center text-lg-end">
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-google-plus-g"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-pinterest-p"></i></a>
+
+                    </div>
+                </div>
+            </div>
+        
+        <p class="text-light py-2 px-5 m-3">    Copyright 2014 Company name. Designed By Themezy. All rights reserved</p>
+        </div>
+    </footer>
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
